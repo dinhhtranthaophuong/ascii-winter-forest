@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="en">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -157,7 +157,7 @@
   <canvas id="asciiCanvas"></canvas>
 </div>
 
-<button id="uiToggle" title="Bảng điều khiển (H để ẩn hoàn toàn)">⚙</button>
+<button id="uiToggle" title="Control Panel (Press H to hide completely)">⚙</button>
 
 <div id="controls" class="hidden">
   <div class="ctrl-header">
@@ -165,21 +165,21 @@
     <span class="ctrl-fps" id="fpsBadge">60 FPS</span>
   </div>
   <div class="ctrl-group">
-    <div class="ctrl-label"><span>Độ mịn ký tự</span><span id="valDensity">112</span></div>
+    <div class="ctrl-label"><span>Character Density</span><span id="valDensity">112</span></div>
     <input id="rngDensity" type="range" min="64" max="156" step="4" value="112" />
   </div>
   <div class="ctrl-group">
-    <div class="ctrl-label"><span>Cường độ gió</span><span id="valWind">100%</span></div>
+    <div class="ctrl-label"><span>Wind Intensity</span><span id="valWind">100%</span></div>
     <input id="rngWind" type="range" min="0" max="200" step="10" value="100" />
   </div>
   <div class="ctrl-group">
-    <div class="ctrl-label"><span>Mật độ tuyết</span><span id="valSnow">100%</span></div>
+    <div class="ctrl-label"><span>Snow Density</span><span id="valSnow">100%</span></div>
     <input id="rngSnow" type="range" min="0" max="200" step="10" value="100" />
   </div>
   <div class="ctrl-actions">
-    <button class="btn" id="btnGust">🌬 Thổi gió ngay</button>
-    <button class="btn" id="btnMeteor">🌠 Sao băng ngay</button>
-    <button class="btn btn-full" id="btnHideAll">Ẩn hoàn toàn nút (Nhấn H để hiện)</button>
+    <button class="btn" id="btnGust">🌬 Trigger Wind Gust</button>
+    <button class="btn" id="btnMeteor">🌠 Shooting Star</button>
+    <button class="btn btn-full" id="btnHideAll">Hide UI Completely (Press H to show)</button>
   </div>
 </div>
 
